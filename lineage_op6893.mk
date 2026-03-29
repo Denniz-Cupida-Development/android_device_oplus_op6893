@@ -21,15 +21,20 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile
 $(call inherit-product, device/oplus/op6893/device.mk)
 
+# Lunaris-AOSP
+LUNARIS_BUILD_TYPE := OFFICIAL
+PERF_ANIM_OVERRIDE := true
+TARGET_BOOT_ANIMATION_RES := 1080
+TARGET_CUSTOM_UDFPS := true
+TARGET_SUPPORTS_QUICK_TAP := true
+TARGET_USE_FILES := true
+TARGET_USE_MAPS := true
+WITH_PIXEL_LAUNCHER := false
+WITH_GMS := true
+WITH_GMS_COMMS_SUITE := false
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
-
-# EvolutionX Flags
-TARGET_BOOT_ANIMATION_RES := 1080
-TARGET_BUILD_APERTURE_CAMERA := false
-TARGET_HAS_UDFPS := true
-TARGET_SUPPORTS_QUICK_TAP := true
-PERF_ANIM_OVERRIDE := true
 
 # Device identifier. This must come after all inclusions.
 PRODUCT_NAME := lineage_op6893
