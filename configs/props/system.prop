@@ -95,3 +95,6 @@ persist.sys.usb.config=mtp,adb
 # Camera
 persist.camera.HAL3.enabled=1
 persist.camera.eis.enabled=1
+
+# Lunaris
+ro.lunaris.maintainer=Rakhshan
