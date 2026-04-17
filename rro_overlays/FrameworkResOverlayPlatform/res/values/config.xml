@@ -403,6 +403,15 @@
          -->
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M -460,49 L -460,109 L -400,109 L -400,49 Z</string>
 
+   <!-- Like config_mainBuiltInDisplayCutout, but this path is used to report the
+         one single bounding rect per device edge to the app via
+         {@link DisplayCutout#getBoundingRect}. Note that this path should try to match the visual
+         appearance of the cutout as much as possible, and may be smaller than
+         config_mainBuiltInDisplayCutout
+         -->
+    <string name="config_mainBuiltInDisplayCutoutRectApproximation" translatable="false">M -540,0 L -540,115 L -370,115 L -370,0 Z</string>
+
+
     <!-- True if the device supports Sustained Performance Mode-->
     <bool name="config_sustainedPerformanceModeSupported">true</bool>
 
