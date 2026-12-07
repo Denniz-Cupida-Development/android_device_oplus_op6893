@@ -291,6 +291,10 @@ PRODUCT_COPY_FILES += \
     system/core/libprocessgroup/profiles/task_profiles.json:$(TARGET_COPY_OUT_VENDOR)/etc/task_profiles.json \
     $(DEVICE_PATH)/configs/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
 
+# Display
+PRODUCT_COPY_FILES += \
+    $(DEVICE_PATH)/configs/displayconfig/display_0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_0.xml
+
 # RcsService
 PRODUCT_PACKAGES += \
     com.android.ims.rcsmanager \
