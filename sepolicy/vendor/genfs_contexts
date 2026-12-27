@@ -111,3 +111,9 @@ genfscon proc /tee_bind_core                                                    
 
 # Alert Slider
 genfscon proc /tristatekey                                                                  u:object_r:vendor_proc_tri_state_key:s0
+
+# Camera Torch
+genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/mt6360_pmu_fled.3.auto/mt6360_pmu_fled.0/rt-flash-led.0/flashlight/mt-flash-led1/torch_brightness     u:object_r:vendor_torch_sysfs:s0
+genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/mt6360_pmu_fled.3.auto/mt6360_pmu_fled.0/rt-flash-led.0/flashlight/mt-flash-led1/torch_max_brightness u:object_r:vendor_torch_sysfs:s0
+genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/mt6360_pmu_fled.3.auto/mt6360_pmu_fled.1/rt-flash-led.1/flashlight/mt-flash-led2/torch_brightness     u:object_r:vendor_torch_sysfs:s0
+genfscon sysfs /devices/platform/11f00000.i2c5/i2c-5/5-0034/mt6360_pmu_fled.3.auto/mt6360_pmu_fled.1/rt-flash-led.1/flashlight/mt-flash-led2/torch_max_brightness u:object_r:vendor_torch_sysfs:s0

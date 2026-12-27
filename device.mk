@@ -133,6 +133,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     libcamera_metadata_shim
 
+$(call soong_config_set,libcameraservice,ext_lib,//$(DEVICE_PATH):libcameraservice_extension.MTKTorch)
+
 # Display
 PRODUCT_PACKAGES += \
     android.hardware.graphics.common-V2-ndk.vendor \
